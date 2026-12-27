@@ -1,14 +1,15 @@
-# Wordpress-TNG Login Widget: Core618 security release
+# Wordpress-TNG Login Widget: security release
 
-**Version 3.1.4 (Core618 security release)**
+**Version 3.2 (security release)**
 
-This is a maintained fork of [Mahesh Upadhyaya's Wordpress-TNG Login Widget](https://github.com/upavadi/tng-wp-login). It keeps everything the original does and fixes a set of security problems and compatibility issues with current versions of TNG, WordPress and PHP. There are no new features, and setup works the same way.
+This is a maintained fork of [Mahesh Upadhyaya's Wordpress-TNG Login Widget](https://github.com/upavadi/tng-wp-login).It fixes a set of security problems and compatibility issues with current version 15 of TNG, WordPress and PHP. There are no new features, and setup works the same way.
 
 **Download:** https://github.com/Core618/tng-wp-login/archive/refs/heads/master.zip
 
 ---
 
-## What's new in 3.1.4
+## What's new in 3.2. 
+Sincere thanks to Jim Williamson for creating this security release.
 
 ### Security fixes
 - **SQL injection:** database lookups on the public registration form (and eight others) now use prepared statements.
@@ -46,25 +47,11 @@ The plugin keeps its settings **inside its own folder**. Before replacing the pl
 
 If you skip step 3, the plugin will ask for your TNG path again and your custom texts and reCAPTCHA keys will be reset.
 
-## Credits and licence
-Original plugin by **Mahesh Upadhyaya** ([upavadi/tng-wp-login](https://github.com/upavadi/tng-wp-login)). Security release maintained by [Core618](https://github.com/Core618). Licensed under the [MIT licence](http://opensource.org/licenses/MIT), as is the original.
-
-These fixes are being offered back to the original project. Until they're accepted there, report issues with this release [here](https://github.com/Core618/tng-wp-login/issues).
-
----
----
-
-# Original README by Mahesh Upadhyaya
-*Kept unchanged below for reference. Version numbers and test-site links refer to the original project.*
-
-# **Wordpress-TNG Login Widget** # 
-
 ## **Download**
-Current Version 3.1.3b
+Current Version 3.2
  - to add ability to work with TNG tables available in TNG Setup. (https://github.com/upavadi/tng-wp-login/archive/refs/heads/master.zip)
 - Release versions 1.0.4, 2.0.1, 2.0.2, 2.0.3, 2.0.3.2, V3.1.3a https://github.com/upavadi/tng-wp-login/releases/latest have been updated with V3.1.3b
 
-- ***Test Site:*** http://trial.upavadi.net/  __does not use Wordpress - TNG Integration__.
 - ***Live Site: http://www.upavadi.net/   site uses Kloosterman method for wordpress / TNG integration***
  - __On both sites, Wordpress and TNG are installed in their own folders.__
 
