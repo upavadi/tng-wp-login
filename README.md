@@ -1,28 +1,29 @@
-# TNG WordPress Login Widget: security release
+# TNG WordPress Login Widget: Security Release
 
 **Version 3.2 (security release)**
 
-This is a maintained fork of [Mahesh Upadhyaya's TNG WordPress Login Widget](https://github.com/upavadi/tng-wp-login). It fixes a set of security problems and compatibility issues with TNG 15, WordPress and PHP. There are no new features, and setup works the same way.
+This is a maintained fork of [Mahesh Upadhyaya's WordPress-TNG Login Widget](https://github.com/upavadi/tng-wp-login). It fixes security and compatibility issues with TNG 15, current WordPress releases and PHP. There are no new features, and setup works the same way.
 
 **Download:** https://github.com/Core618/tng-wp-login/archive/refs/heads/master.zip
 
 ---
 
 ## What's new in 3.2
-Sincere thanks to Jim Williamson for preparing this security release.
+Sincere thanks to Jim Williamson for producing this security release.
 
 ### Security fixes
-- **SQL injection:** database lookups on the public registration form and eight other locations now use prepared statements.
+- **SQL injection:** database lookups on the public registration form and eight other forms now use prepared statements.
 - **Account takeover through the profile page:**
-  - the profile form is now protected against cross-site request forgery (CSRF);
-  - a member can no longer change another member's TNG email or password by editing a hidden form field.
-- **Admin settings forms:** all 14 settings forms now use WordPress security tokens (nonces), and only administrators can save changes.
-- **Cross-site scripting (XSS):** values entered in forms are escaped before they are displayed on the page.
-- **Redirects:** after login and logout, visitors can only be redirected to pages on your own site.
+  - the form is now protected against cross-site request forgery (CSRF);
+  - hidden fields can no longer let a member change another member's TNG email or password.
+- **Admin settings forms:** all 14 now use WordPress nonces, and only administrators can save changes.
+- **Cross-site scripting (XSS):** form values are escaped before being displayed.
+- **Redirects:** login and logout redirects are restricted to pages on the same site.
 - **Login cookies:** cookies are marked secure on HTTPS sites.
-- **reCAPTCHA:** responses are verified with Google, so submissions can no longer bypass reCAPTCHA verification.
+- **reCAPTCHA:** responses are now verified with Google, preventing bots from skipping the check.
 - **Password hash:** the profile page no longer sends the stored password hash to the browser.
-- **Settings files:** `config.json`, `config_privacy.json`, and `keyValue.json` can no longer be downloaded directly on Apache servers. The plugin now ships with empty reCAPTCHA keys; enter your own on the Keys settings page.
+- **Settings files:** Apache servers can no longer download `config.json`, `config_privacy.json` or `keyValue.json` directly.
+- **reCAPTCHA keys:** the plugin now ships with empty keys; enter your own on the Keys settings page.
 
 ### Compatibility and bug fixes
 - **TNG 15:** setup now works when TNG's own *Root Path* setting is blank. TNG 15 leaves it blank and works the path out itself.
